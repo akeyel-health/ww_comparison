@@ -27,7 +27,7 @@
 # 4) Run the wwinference model for each valid forecast date and region
 #      This step is time-consuming, may want to run on cluster / multiple computers
 # 5A) Calculate the CRPS score for the wwinference model output generated in step 4.
-# 5B) Compile the CRPS scores for the wwinference model output genereataed in step 5B
+# 5B) Compile the CRPS scores for the wwinference model output generated in step 5B
 # 6) Run the two null models for each forecast date and region
 # 7) Compile additional variables for assessing model performance
 #    NOTE: These are not used in this manuscript, but this manuscript uses a
@@ -55,11 +55,12 @@
 # 5B_AssembleCRPS.R
 # 6_Generate_Null_model.R
 # 7_Process_Additional_Variables.R
+# 7B_Wastewater_Sample_sizes.R
 # 8A_Hospital forecasting evaluation - data prep script.R
 # 8B_glmmTMB wastewater hospital forecast model for COVID-19.R
-# 9A_Combine_models_natural_scale.R
-# 9B_Combine_models_ln_scale.R
-# 9C_Patch_In_Wastewater_Only_Model.R
+# 9A_Combine_CRPS_across_models_natural_scale.R
+# 9B_Combine_CRPS_across_models_ln_scale.R
+# 9C_Wastewater_Only_Model.R
 # 10_Analyze_CRPS_subset.R
 # 11A_Make_Manuscript_Figures.R
 # 11B_Manuscript_Figure_Functions.R
