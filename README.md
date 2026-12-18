@@ -21,7 +21,7 @@ RStudio 2023.03.0+386 "Cherry Blossom" Release
 and RStudio Version 2023.12.1+402 "Ocean Storm" Release
 
 Scripts 9C - 11B were run on R version 4.5.1 with RStudio Version 2025.05.1 Build 513
-Packages as of 2026-12-17 were on the following versions:
+Packages as of 2026-12-17 were on the following versions*:
 lubridate 1.9.4
 zoo 1.8-15
 EpiEstim 2.2-4
@@ -33,9 +33,13 @@ gridExtra 2.3
 tidyr 1.3.1
 scales 1.4.0
 stringr 1.6.0
-Package versions not reported for rstatix, tm, ggpubr, glmmTMB, insight
+glmmTMB 1.1.14
+rstatix 0.7.3
+tm 0.7-18
+ggpubr 0.6.3
+insight 1.5.1
 
-These are not necessarily the version used during the project, as packages and R have been updated since the initial analyses were conducted.
+*These are not necessarily the versions used during the project, as packages and R have been updated since the initial analyses were conducted.
 
 Data Inputs:
 Hospitalization data are available online at:
